@@ -1,0 +1,19 @@
+website/docs/user-guide/extensions/daytona.mdx
+  s_2e0f37b35b5da6::t_72ab6fadf23e54 71,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3795002b07f5a1acc7ee8551a3a9c591ce1d0bab",
+  "prompts": {},
+  "sessions": {
+    "s_2e0f37b35b5da6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d332bc76bffeJRz3cwwslbdZr6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
