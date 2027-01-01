@@ -1,0 +1,23 @@
+website/docs/user-guide/extensions/daytona.mdx
+  s_2e0f37b35b5da6::t_22d84991092926 6,10,13,69,72,80,113,115-140,144,148-149,153
+website/docs/user-guide/extensions/extensions.mdx
+  s_2e0f37b35b5da6::t_2a6b373ff6d79a 17,26,52
+website/docs/user-guide/tools/code_execution.mdx
+  s_2e0f37b35b5da6::t_6daf9c52ad9a82 156,264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8612ea1dbb81c7de0a7bcda29400d07ad124f291",
+  "prompts": {},
+  "sessions": {
+    "s_2e0f37b35b5da6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d332bc76bffeJRz3cwwslbdZr6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
